@@ -1,0 +1,16 @@
+body{
+    background-color: greenyellow;
+}
+.ensemble{
+    background-color: greenyellow;
+    width: 1000px;
+    height: 900px;
+padding: 16px;
+}
+#image{
+    width: 1000px;
+}
+hr{
+    color: black;
+    height: 10px;
+}
